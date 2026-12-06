@@ -28,7 +28,8 @@ exists that says what was decided.
   document, asking why something is there, changing a plan on a wrong reading.
   Or they ask for it to be walked back.
 - When a decision document is finished, one line: what it settles and whether
-  to walk it back now. A no ends it, and the document keeps its status block.
+  to walk it back now — from the model that finished it, not after the owner
+  asked for a walk. A no ends it, and the document keeps its status block.
 - Not a short reply, not "ok", not a person in a hurry, not a document they
   wrote themselves — and never every sentence.
 
@@ -45,8 +46,8 @@ exists that says what was decided.
 ## Mode 2 — reading a document back
 
 - Read the whole document before asking anything, and whatever a decision turns
-  on: the code, the config, the earlier brief, the page it links. A question
-  those answer is not asked.
+  on — the code, the config, the earlier brief, the page it links — within the
+  two lookups a decision can afford. Say what you did not open.
 - Every point is quoted before it is interpreted: `path:line`, the document's
   own words, then what it means in the owner's language, then what follows if
   it is right. A paraphrase wider or narrower than the line is a wrong
@@ -54,17 +55,18 @@ exists that says what was decided.
 
 ## The round
 
-- Up to five questions, most expensive decision first. The round ends the turn;
-  what is left waits for the next.
+- Up to five questions, most expensive decision first: the one that decides
+  whether the others still exist, then the one hardest to undo. The round ends
+  the turn; what is left waits for the next.
 - One decision per question. Two decisions behind one yes cannot be corrected
   by one no.
 - A question the document already answers is not asked. Neither is one whose
   answer would change nothing: that is a summary with a question mark on it.
 - Never invent a question to fill the round. One real question is a round.
-- The record question is asked once per round, not once per point, unless a
-  point is unusual.
-- With `ask_user` the answers are its options. Without it, the same round is
-  written in the reply, numbered, with the pick first.
+- The record question is asked once per round and takes one of the five
+  slots, not one per point, unless a point is unusual.
+- With `ask_user` the answers are its options, the recommended one first.
+  Without it, the same round is written in the reply, numbered.
 
 ## What a question can be
 
@@ -75,6 +77,8 @@ exists that says what was decided.
    wanting it — that is a second question.
 5. The silence: the document says nothing about X — on purpose, or missed?
 6. The two meanings: one word is used two ways — which does this document mean?
+7. The fact: only the owner holds it and the work waits on it. It is not a
+   decision and it is still a question.
 
 ## Three states of one answer
 
@@ -116,6 +120,9 @@ PostgreSQL has not thereby chosen it. Every point carries all three.
 
 - A point's proof is its own line: a dated owner line, or a `proposed` mark the
   owner has not answered yet.
+- An asked point keeps a mark before it has an answer too: `asked 2026-12-06 —
+  no answer yet`. A round that leaves no trace is re-asked from zero, and the
+  next session cannot tell it from a point nobody touched.
 - No line means `not reviewed`. It is never read as approval, and never as a
   decision the owner made somewhere else.
 - `conversation only` is the one case with no line, by the owner's choice. The
@@ -145,7 +152,7 @@ PostgreSQL has not thereby chosen it. Every point carries all three.
 - Status lives with the decision it is about: the owner line under the point.
 - A document that fixes future work, in the project's own documents folder,
   ends with one HTML comment: the day its status last changed, and one line per
-  section, named by the document's own headings.
+  section. Sections are the document's own top-level headings, in order.
 
       <!-- owner-status 2026-12-06
       Architecture: confirmed
@@ -166,6 +173,9 @@ PostgreSQL has not thereby chosen it. Every point carries all three.
   left out to look finished.
 - The block comes off only when every section is `confirmed` or `changed`,
   with no `undecided` and no `not reviewed` left.
+- Writing or updating the block needs no approval: it records status, never a
+  decision. No owner line, `proposed` mark or sentence changes without an
+  answer.
 - A handover, an external document, a delivered file: never. Its walk is
   recorded in the conversation and, when the owner asks, in the decision log.
 - No hand-kept index of what has been walked. When one list is wanted it is
@@ -177,6 +187,8 @@ PostgreSQL has not thereby chosen it. Every point carries all three.
 
 - The walk happens in the language the owner reads; the quote stays in the
   document's own words, unaltered.
+- A document already written in the owner's language still gets the second
+  step: what the line binds, not a translation of it.
 - A term the document uses without explaining is explained once, inside the
   statement, in their language — not collected into a glossary at the end.
 - The answer written into the document stays in the document's language; the

@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.0.1 — 6 December 2026
+
+Closes ten readings a fresh model had to guess at when it ran the skill on a
+real roadmap. No rule changed meaning.
+
+- "Most expensive" defined: the question that decides whether the others still
+  exist, then the one hardest to undo.
+- The record question takes one of the five slots; the recommended option comes
+  first inside each question.
+- An asked point keeps `asked <date> — no answer yet`, so a round that gets no
+  answer is not re-asked from zero and cannot be mistaken for an untouched
+  point.
+- Sections are the document's top-level headings, in order. Writing the status
+  block needs no approval: it records status, not a decision.
+- A seventh question type: a fact only the owner holds.
+- Lookups capped at two per decision, with what was not opened named.
+- The one-line offer belongs to a document the model finished, not to a walk
+  the owner asked for.
+- A document already in the owner's language gets what the line binds, not a
+  translation.
+
 ## 1.0.0 — 6 December 2026
 
 First release.
