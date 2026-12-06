@@ -65,8 +65,11 @@ Read the document to the end before asking anything. For each decision it
 settles: quote the line with path:line, say what it means and what follows if
 it is right, then ask — yes / no, and what should change / not decided yet.
 Ask the three states separately: do I know it, do I want it, where should it be
-recorded. Write my answer into the document with the date and my own words.
-Three to five questions per round, most expensive first, and stop.
+recorded. Write my answer into the document with the date and my own words,
+and keep the owner-status block at the end true.
+
+Up to five questions per round, most expensive first, then stop. Never ask a
+question the document already answers, and never invent one to fill the round.
 ```
 
 ## Licence
