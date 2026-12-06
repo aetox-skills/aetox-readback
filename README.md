@@ -43,11 +43,19 @@ Cost: not reviewed
 When a decision document is being written, or exists and its owner shows they
 do not know what it settled — or asks for it to be walked back.
 
-## Install
+## Getting it
 
-In Aetox: Skills → install from repository `aetox-skills/aetox-readback`.
-Anything else: copy `SKILL.md` into the folder your agent reads skills from.
-See [INSTALL.md](INSTALL.md).
+**Aetox Harness** — the skill ships with the app: open Skills and it is on the
+shelf, nothing to install. A build from before it was bundled installs it from
+this repository like any other agent.
+
+**Any other agent** — send it this link and it installs the skill itself:
+
+```
+https://github.com/aetox-skills/aetox-readback
+```
+
+Details, including the optional `/ทวน` preset, are in [INSTALL.md](INSTALL.md).
 
 ## The `/ทวน` preset (optional)
 

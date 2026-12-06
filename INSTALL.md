@@ -2,9 +2,11 @@
 
 ## In Aetox
 
-1. Open **Skills** and install from the repository `aetox-skills/aetox-readback`.
-   The repository root holds one `SKILL.md`, so it installs as the skill
-   `aetox-readback`.
+It ships with the app: open **Skills** and `aetox-readback` sits on the shelf.
+
+1. A build from before it was bundled installs it from the repository
+   `aetox-skills/aetox-readback` instead. The repository root holds one
+   `SKILL.md`, so it installs as the skill `aetox-readback`.
 2. The skill opens itself when a decision document is being written, or when a
    document exists and its owner shows they do not know what it settled, or when
    the owner asks for one to be walked back.
