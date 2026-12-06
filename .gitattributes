@@ -1,0 +1,4 @@
+# The skill is linted for CRLF and read on every desk; keep one ending.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
